@@ -1,6 +1,23 @@
 {
-  "last_pick_day": "2026-11-28",
+  "last_pick_day": "2026-11-29",
   "matches": [
+    {
+      "day": "2026-11-29",
+      "event_id": "20c78c2ef75c4a6d7f4af81dd32e97cd",
+      "sport_key": "soccer_spain_la_liga",
+      "league": "La Liga - Spain",
+      "home_team": "Celta Vigo",
+      "away_team": "Villarreal",
+      "commence_time": "2026-11-29T17:30:00Z",
+      "odds_home": 2.72,
+      "odds_draw": 3.41,
+      "odds_away": 2.51,
+      "status": "scheduled",
+      "home_score": null,
+      "away_score": null,
+      "result": null,
+      "last_settle_attempt": null
+    },
     {
       "day": "2026-11-28",
       "event_id": "f84a9da7eedd0ca11a28a1a7a8edddc7",
