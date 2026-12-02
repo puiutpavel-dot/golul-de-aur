@@ -1,6 +1,23 @@
 {
-  "last_pick_day": "2026-12-02",
+  "last_pick_day": "2026-12-03",
   "matches": [
+    {
+      "day": "2026-12-03",
+      "event_id": "0c1ccc010b185ada698661a21316696c",
+      "sport_key": "soccer_epl",
+      "league": "EPL",
+      "home_team": "Tottenham Hotspur",
+      "away_team": "Fulham",
+      "commence_time": "2026-12-03T20:00:00Z",
+      "odds_home": 1.75,
+      "odds_draw": 3.75,
+      "odds_away": 4.61,
+      "status": "scheduled",
+      "home_score": null,
+      "away_score": null,
+      "result": null,
+      "last_settle_attempt": null
+    },
     {
       "day": "2026-12-02",
       "event_id": "28546d4aefd5efb320c2d2ceee11b66d",
@@ -12,11 +29,11 @@
       "odds_home": 2.14,
       "odds_draw": 3.58,
       "odds_away": 3.22,
-      "status": "scheduled",
-      "home_score": null,
-      "away_score": null,
-      "result": null,
-      "last_settle_attempt": null
+      "status": "finished",
+      "home_score": 0,
+      "away_score": 0,
+      "result": "X",
+      "last_settle_attempt": "2026-12-02T22:30:31Z"
     },
     {
       "day": "2026-12-01",
