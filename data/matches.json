@@ -1,6 +1,23 @@
 {
-  "last_pick_day": "2026-12-04",
+  "last_pick_day": "2026-12-05",
   "matches": [
+    {
+      "day": "2026-12-05",
+      "event_id": "08bc048e18105e5b3e41fae5d67a0500",
+      "sport_key": "soccer_germany_bundesliga",
+      "league": "Bundesliga - Germany",
+      "home_team": "Union Berlin",
+      "away_team": "Hamburger SV",
+      "commence_time": "2026-12-05T14:30:00Z",
+      "odds_home": 2.4,
+      "odds_draw": 3.38,
+      "odds_away": 2.88,
+      "status": "scheduled",
+      "home_score": null,
+      "away_score": null,
+      "result": null,
+      "last_settle_attempt": null
+    },
     {
       "day": "2026-12-04",
       "event_id": "ae879dadcd548f1a496b6751b4d85bff",
@@ -12,11 +29,11 @@
       "odds_home": 1.92,
       "odds_draw": 3.45,
       "odds_away": 4.07,
-      "status": "scheduled",
-      "home_score": null,
-      "away_score": null,
-      "result": null,
-      "last_settle_attempt": null
+      "status": "finished",
+      "home_score": 2,
+      "away_score": 2,
+      "result": "X",
+      "last_settle_attempt": "2026-12-05T02:01:46Z"
     },
     {
       "day": "2026-12-03",
