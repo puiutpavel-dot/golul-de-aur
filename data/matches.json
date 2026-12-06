@@ -1,6 +1,23 @@
 {
-  "last_pick_day": "2026-12-06",
+  "last_pick_day": "2026-12-07",
   "matches": [
+    {
+      "day": "2026-12-07",
+      "event_id": "b179b898dfd55412a2e75dfe42752adc",
+      "sport_key": "soccer_italy_serie_a",
+      "league": "Serie A - Italy",
+      "home_team": "Venezia",
+      "away_team": "Sassuolo",
+      "commence_time": "2026-12-07T17:30:00Z",
+      "odds_home": 2.21,
+      "odds_draw": 3.42,
+      "odds_away": 3.22,
+      "status": "scheduled",
+      "home_score": null,
+      "away_score": null,
+      "result": null,
+      "last_settle_attempt": null
+    },
     {
       "day": "2026-12-06",
       "event_id": "93deed2cc6f80d75270abbb13437c51c",
@@ -12,11 +29,11 @@
       "odds_home": 2.63,
       "odds_draw": 2.89,
       "odds_away": 3.03,
-      "status": "scheduled",
-      "home_score": null,
-      "away_score": null,
-      "result": null,
-      "last_settle_attempt": null
+      "status": "finished",
+      "home_score": 0,
+      "away_score": 3,
+      "result": "2",
+      "last_settle_attempt": "2026-12-06T23:36:30Z"
     },
     {
       "day": "2026-12-05",
