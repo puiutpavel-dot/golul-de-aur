@@ -1,6 +1,23 @@
 {
-  "last_pick_day": "2026-12-07",
+  "last_pick_day": "2026-12-08",
   "matches": [
+    {
+      "day": "2026-12-08",
+      "event_id": "9aeb221243f84003c1857479e76c7c09",
+      "sport_key": "soccer_uefa_champs_league",
+      "league": "UEFA Champions League",
+      "home_team": "AEK Athens",
+      "away_team": "Galatasaray",
+      "commence_time": "2026-12-08T20:00:00Z",
+      "odds_home": 2.61,
+      "odds_draw": 3.57,
+      "odds_away": 2.56,
+      "status": "scheduled",
+      "home_score": null,
+      "away_score": null,
+      "result": null,
+      "last_settle_attempt": null
+    },
     {
       "day": "2026-12-07",
       "event_id": "b179b898dfd55412a2e75dfe42752adc",
@@ -12,11 +29,11 @@
       "odds_home": 2.21,
       "odds_draw": 3.42,
       "odds_away": 3.22,
-      "status": "scheduled",
-      "home_score": null,
-      "away_score": null,
-      "result": null,
-      "last_settle_attempt": null
+      "status": "finished",
+      "home_score": 2,
+      "away_score": 1,
+      "result": "1",
+      "last_settle_attempt": "2026-12-08T05:18:07Z"
     },
     {
       "day": "2026-12-06",
