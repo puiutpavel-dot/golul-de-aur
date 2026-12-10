@@ -1,6 +1,23 @@
 {
-  "last_pick_day": "2026-12-09",
+  "last_pick_day": "2026-12-10",
   "matches": [
+    {
+      "day": "2026-12-10",
+      "event_id": "6c9201a6b009c1ef18018ccbaf9c8e58",
+      "sport_key": "soccer_uefa_europa_league",
+      "league": "UEFA Europa League",
+      "home_team": "Lech Poznań",
+      "away_team": "Ferencváros TC",
+      "commence_time": "2026-12-10T20:00:00Z",
+      "odds_home": 2.75,
+      "odds_draw": 3.46,
+      "odds_away": 2.46,
+      "status": "scheduled",
+      "home_score": null,
+      "away_score": null,
+      "result": null,
+      "last_settle_attempt": null
+    },
     {
       "day": "2026-12-09",
       "event_id": "035ff956c73ea2a9700fef5aaa880268",
@@ -12,11 +29,11 @@
       "odds_home": 2.5,
       "odds_draw": 3.75,
       "odds_away": 2.59,
-      "status": "scheduled",
-      "home_score": null,
-      "away_score": null,
-      "result": null,
-      "last_settle_attempt": null
+      "status": "finished",
+      "home_score": 2,
+      "away_score": 1,
+      "result": "1",
+      "last_settle_attempt": "2026-12-10T05:55:54Z"
     },
     {
       "day": "2026-12-08",
