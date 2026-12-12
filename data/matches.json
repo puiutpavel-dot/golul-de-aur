@@ -1,6 +1,23 @@
 {
-  "last_pick_day": "2026-12-11",
+  "last_pick_day": "2026-12-12",
   "matches": [
+    {
+      "day": "2026-12-12",
+      "event_id": "e7d99229906cb5415e41b96f3e1319bc",
+      "sport_key": "soccer_italy_serie_a",
+      "league": "Serie A - Italy",
+      "home_team": "Cagliari",
+      "away_team": "Venezia",
+      "commence_time": "2026-12-12T14:00:00Z",
+      "odds_home": 2.84,
+      "odds_draw": 3.16,
+      "odds_away": 2.58,
+      "status": "scheduled",
+      "home_score": null,
+      "away_score": null,
+      "result": null,
+      "last_settle_attempt": null
+    },
     {
       "day": "2026-12-11",
       "event_id": "dd58d91fd38ea068041fc37be366c5eb",
@@ -12,11 +29,11 @@
       "odds_home": 2.27,
       "odds_draw": 3.47,
       "odds_away": 3.02,
-      "status": "scheduled",
-      "home_score": null,
-      "away_score": null,
-      "result": null,
-      "last_settle_attempt": null
+      "status": "finished",
+      "home_score": 1,
+      "away_score": 3,
+      "result": "2",
+      "last_settle_attempt": "2026-12-12T04:39:32Z"
     },
     {
       "day": "2026-12-10",
