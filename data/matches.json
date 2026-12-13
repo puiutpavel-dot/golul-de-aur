@@ -1,6 +1,23 @@
 {
-  "last_pick_day": "2026-12-12",
+  "last_pick_day": "2026-12-13",
   "matches": [
+    {
+      "day": "2026-12-13",
+      "event_id": "3403ebd7d24ba00a0205b0cca08611cf",
+      "sport_key": "soccer_france_ligue_one",
+      "league": "Ligue 1 - France",
+      "home_team": "Lorient",
+      "away_team": "Lille",
+      "commence_time": "2026-12-13T14:00:00Z",
+      "odds_home": 3.02,
+      "odds_draw": 3.12,
+      "odds_away": 2.47,
+      "status": "scheduled",
+      "home_score": null,
+      "away_score": null,
+      "result": null,
+      "last_settle_attempt": null
+    },
     {
       "day": "2026-12-12",
       "event_id": "e7d99229906cb5415e41b96f3e1319bc",
