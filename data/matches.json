@@ -1,5 +1,5 @@
 {
-  "last_pick_day": "2026-12-14",
+  "last_pick_day": "2026-12-15",
   "matches": [
     {
       "day": "2026-12-14",
@@ -12,11 +12,11 @@
       "odds_home": 2.57,
       "odds_draw": 3.15,
       "odds_away": 2.86,
-      "status": "scheduled",
-      "home_score": null,
-      "away_score": null,
-      "result": null,
-      "last_settle_attempt": null
+      "status": "finished",
+      "home_score": 1,
+      "away_score": 1,
+      "result": "X",
+      "last_settle_attempt": "2026-12-15T11:29:05Z"
     },
     {
       "day": "2026-12-13",
