@@ -1,6 +1,23 @@
 {
-  "last_pick_day": "2026-12-17",
+  "last_pick_day": "2026-12-18",
   "matches": [
+    {
+      "day": "2026-12-18",
+      "event_id": "a59c135ff20f24b122d68dc19653f8b5",
+      "sport_key": "soccer_italy_serie_a",
+      "league": "Serie A - Italy",
+      "home_team": "Frosinone",
+      "away_team": "Lazio",
+      "commence_time": "2026-12-18T17:30:00Z",
+      "odds_home": 3.07,
+      "odds_draw": 3.9,
+      "odds_away": 2.09,
+      "status": "scheduled",
+      "home_score": null,
+      "away_score": null,
+      "result": null,
+      "last_settle_attempt": null
+    },
     {
       "day": "2026-12-14",
       "event_id": "1d1a2c119065ac2e071edcbb245bed65",
