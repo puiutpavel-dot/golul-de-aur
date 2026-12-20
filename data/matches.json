@@ -1,6 +1,23 @@
 {
-  "last_pick_day": "2026-12-20",
+  "last_pick_day": "2026-12-21",
   "matches": [
+    {
+      "day": "2026-12-21",
+      "event_id": "99bda48fd8bed04e7157ac15a1b50a9a",
+      "sport_key": "soccer_epl",
+      "league": "EPL",
+      "home_team": "Chelsea",
+      "away_team": "Aston Villa",
+      "commence_time": "2026-12-21T20:00:00Z",
+      "odds_home": 2.06,
+      "odds_draw": 3.77,
+      "odds_away": 3.29,
+      "status": "scheduled",
+      "home_score": null,
+      "away_score": null,
+      "result": null,
+      "last_settle_attempt": null
+    },
     {
       "day": "2026-12-20",
       "event_id": "e37452b3e3fadd50727efd890672c99b",
