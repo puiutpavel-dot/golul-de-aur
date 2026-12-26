@@ -1,6 +1,23 @@
 {
-  "last_pick_day": "2026-12-26",
+  "last_pick_day": "2026-12-27",
   "matches": [
+    {
+      "day": "2026-12-27",
+      "event_id": "5b74cd66d034e40568553b0e702b69f1",
+      "sport_key": "soccer_epl",
+      "league": "EPL",
+      "home_team": "Manchester United",
+      "away_team": "Nottingham Forest",
+      "commence_time": "2026-12-27T16:30:00Z",
+      "odds_home": 2.05,
+      "odds_draw": 3.72,
+      "odds_away": 3.35,
+      "status": "scheduled",
+      "home_score": null,
+      "away_score": null,
+      "result": null,
+      "last_settle_attempt": null
+    },
     {
       "day": "2026-12-26",
       "event_id": "0b8ecdf8f5e3a8d2aed9fb8c890c0f25",
