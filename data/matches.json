@@ -1,6 +1,23 @@
 {
-  "last_pick_day": "2026-12-28",
+  "last_pick_day": "2026-12-29",
   "matches": [
+    {
+      "day": "2026-12-29",
+      "event_id": "7b8e9fbe2e01f6d226912da50200056b",
+      "sport_key": "soccer_epl",
+      "league": "EPL",
+      "home_team": "Tottenham Hotspur",
+      "away_team": "Brighton and Hove Albion",
+      "commence_time": "2026-12-29T19:30:00Z",
+      "odds_home": 2.89,
+      "odds_draw": 3.33,
+      "odds_away": 2.47,
+      "status": "scheduled",
+      "home_score": null,
+      "away_score": null,
+      "result": null,
+      "last_settle_attempt": null
+    },
     {
       "day": "2026-12-27",
       "event_id": "5b74cd66d034e40568553b0e702b69f1",
