@@ -1,6 +1,23 @@
 {
-  "last_pick_day": "2026-12-29",
+  "last_pick_day": "2026-12-30",
   "matches": [
+    {
+      "day": "2026-12-30",
+      "event_id": "3a22512dccf13c475e6592e80fc898e3",
+      "sport_key": "soccer_epl",
+      "league": "EPL",
+      "home_team": "Aston Villa",
+      "away_team": "Liverpool",
+      "commence_time": "2026-12-30T20:15:00Z",
+      "odds_home": 2.52,
+      "odds_draw": 3.86,
+      "odds_away": 2.52,
+      "status": "scheduled",
+      "home_score": null,
+      "away_score": null,
+      "result": null,
+      "last_settle_attempt": null
+    },
     {
       "day": "2026-12-29",
       "event_id": "7b8e9fbe2e01f6d226912da50200056b",
@@ -12,11 +29,11 @@
       "odds_home": 2.89,
       "odds_draw": 3.33,
       "odds_away": 2.47,
-      "status": "scheduled",
-      "home_score": null,
-      "away_score": null,
-      "result": null,
-      "last_settle_attempt": null
+      "status": "finished",
+      "home_score": 1,
+      "away_score": 1,
+      "result": "X",
+      "last_settle_attempt": "2026-12-29T22:08:29Z"
     },
     {
       "day": "2026-12-27",
