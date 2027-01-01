@@ -1,6 +1,23 @@
 {
-  "last_pick_day": "2027-01-01",
+  "last_pick_day": "2027-01-02",
   "matches": [
+    {
+      "day": "2027-01-02",
+      "event_id": "af77ba575e7ab544baf7f063b89d1d3c",
+      "sport_key": "soccer_italy_serie_a",
+      "league": "Serie A - Italy",
+      "home_team": "Cagliari",
+      "away_team": "Genoa",
+      "commence_time": "2027-01-02T11:30:00Z",
+      "odds_home": 2.71,
+      "odds_draw": 3.01,
+      "odds_away": 2.85,
+      "status": "scheduled",
+      "home_score": null,
+      "away_score": null,
+      "result": null,
+      "last_settle_attempt": null
+    },
     {
       "day": "2027-01-01",
       "event_id": "13207f9928ae7f8b9c7649a7cd22d9db",
