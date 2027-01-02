@@ -12,11 +12,11 @@
       "odds_home": 2.71,
       "odds_draw": 3.01,
       "odds_away": 2.85,
-      "status": "scheduled",
-      "home_score": null,
-      "away_score": null,
-      "result": null,
-      "last_settle_attempt": null
+      "status": "finished",
+      "home_score": 2,
+      "away_score": 1,
+      "result": "1",
+      "last_settle_attempt": "2027-01-02T16:37:12Z"
     },
     {
       "day": "2027-01-01",
